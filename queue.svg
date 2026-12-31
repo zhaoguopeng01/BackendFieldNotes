@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="464" viewBox="0 0 1000 464" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">An empty queue can still have three busy workers</title><desc id="desc">All three jobs leave the queue at step two. The index fails, the chart is cancelled, and only the cover succeeds. The join completes at step five.</desc>
+<rect x="0" y="0" width="1000" height="464" rx="16" fill="#fbfcfe"/>
+<rect x="36" y="31" width="6" height="29" rx="2" fill="#076c63"/>
+<text x="56" y="55" font-size="29" font-weight="700" text-anchor="start" fill="#132d40">An empty queue can still have three busy workers</text>
+<text x="39" y="96" font-size="20" font-weight="400" text-anchor="start" fill="#496175">Each column shows one snapshot of the same three jobs.</text>
+<text x="242" y="148" font-size="19" font-weight="700" text-anchor="middle" fill="#132d40">Enqueued</text>
+<text x="400" y="148" font-size="19" font-weight="700" text-anchor="middle" fill="#132d40">Claimed</text>
+<text x="558" y="148" font-size="19" font-weight="700" text-anchor="middle" fill="#132d40">Index fails</text>
+<text x="716" y="148" font-size="19" font-weight="700" text-anchor="middle" fill="#132d40">Chart stops</text>
+<text x="874" y="148" font-size="19" font-weight="700" text-anchor="middle" fill="#132d40">Cover ready</text>
+<text x="39" y="196" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">Cover</text>
+<rect x="167" y="165" width="150" height="48" rx="6" fill="#e9eff4"/>
+<text x="242" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#496175">Queued</text>
+<rect x="325" y="165" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="400" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="483" y="165" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="558" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="641" y="165" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="716" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="799" y="165" width="150" height="48" rx="6" fill="#076c63"/>
+<text x="874" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">Succeeded</text>
+<text x="39" y="253" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">Index</text>
+<rect x="167" y="222" width="150" height="48" rx="6" fill="#e9eff4"/>
+<text x="242" y="253" font-size="19" font-weight="700" text-anchor="middle" fill="#496175">Queued</text>
+<rect x="325" y="222" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="400" y="253" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="483" y="222" width="150" height="48" rx="6" fill="#fde4d9"/>
+<text x="558" y="253" font-size="19" font-weight="700" text-anchor="middle" fill="#982f0d">Failed</text>
+<rect x="641" y="222" width="150" height="48" rx="6" fill="#fde4d9"/>
+<text x="716" y="253" font-size="19" font-weight="700" text-anchor="middle" fill="#982f0d">Failed</text>
+<rect x="799" y="222" width="150" height="48" rx="6" fill="#fde4d9"/>
+<text x="874" y="253" font-size="19" font-weight="700" text-anchor="middle" fill="#982f0d">Failed</text>
+<text x="39" y="310" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">Chart</text>
+<rect x="167" y="279" width="150" height="48" rx="6" fill="#e9eff4"/>
+<text x="242" y="310" font-size="19" font-weight="700" text-anchor="middle" fill="#496175">Queued</text>
+<rect x="325" y="279" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="400" y="310" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="483" y="279" width="150" height="48" rx="6" fill="#d9ecfb"/>
+<text x="558" y="310" font-size="19" font-weight="700" text-anchor="middle" fill="#1e527e">Working</text>
+<rect x="641" y="279" width="150" height="48" rx="6" fill="#e9e2f6"/>
+<text x="716" y="310" font-size="19" font-weight="700" text-anchor="middle" fill="#583b83">Cancelled</text>
+<rect x="799" y="279" width="150" height="48" rx="6" fill="#e9e2f6"/>
+<text x="874" y="310" font-size="19" font-weight="700" text-anchor="middle" fill="#583b83">Cancelled</text>
+<rect x="35" y="348" width="930" height="1" rx="0" fill="#c5d0d8"/>
+<text x="39" y="382" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">qsize()</text>
+<text x="39" y="426" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">join()</text>
+<text x="242" y="382" font-size="21" font-weight="700" text-anchor="middle" fill="#132d40">3</text>
+<text x="242" y="426" font-size="20" font-weight="700" text-anchor="middle" fill="#496175">Waiting</text>
+<text x="400" y="382" font-size="21" font-weight="700" text-anchor="middle" fill="#132d40">0</text>
+<text x="400" y="426" font-size="20" font-weight="700" text-anchor="middle" fill="#496175">Waiting</text>
+<text x="558" y="382" font-size="21" font-weight="700" text-anchor="middle" fill="#132d40">0</text>
+<text x="558" y="426" font-size="20" font-weight="700" text-anchor="middle" fill="#496175">Waiting</text>
+<text x="716" y="382" font-size="21" font-weight="700" text-anchor="middle" fill="#132d40">0</text>
+<text x="716" y="426" font-size="20" font-weight="700" text-anchor="middle" fill="#496175">Waiting</text>
+<text x="874" y="382" font-size="21" font-weight="700" text-anchor="middle" fill="#132d40">0</text>
+<text x="874" y="426" font-size="20" font-weight="700" text-anchor="middle" fill="#076c63">Returned</text>
+</svg>

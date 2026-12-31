@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="464" viewBox="0 0 1000 464" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif"><title id="title">Two restarts hide 140 requests in one minute</title><desc id="desc">Worker A restarts after 15 seconds and worker B after 30 seconds. The merged series loses 50 requests in one interval and 90 in the next.</desc>
+<rect x="0" y="0" width="1000" height="464" rx="16" fill="#fbfcfe"/>
+<rect x="36" y="31" width="6" height="29" rx="2" fill="#076c63"/>
+<text x="56" y="55" font-size="29" font-weight="700" text-anchor="start" fill="#132d40">Two restarts hide 140 requests in one minute</text>
+<rect x="39" y="86" width="22" height="18" rx="3" fill="#496175"/>
+<text x="73" y="102" font-size="19" font-weight="500" text-anchor="start" fill="#132d40">Change in service sum</text>
+<rect x="324" y="86" width="22" height="18" rx="3" fill="#076c63"/>
+<text x="358" y="102" font-size="19" font-weight="500" text-anchor="start" fill="#132d40">Sum of worker increments</text>
+<text x="957" y="102" font-size="18" font-weight="400" text-anchor="end" fill="#496175">Requests per interval</text>
+<text x="41" y="163" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">0–15 s</text>
+<rect x="164" y="133" width="151.5" height="18" rx="2" fill="#496175"/>
+<text x="326" y="149" font-size="19" font-weight="700" text-anchor="start" fill="#496175">30</text>
+<rect x="164" y="159" width="151.5" height="18" rx="2" fill="#076c63"/>
+<text x="326" y="175" font-size="19" font-weight="700" text-anchor="start" fill="#076c63">30</text>
+<rect x="26" y="191" width="948" height="63" rx="8" fill="#eff5f8"/>
+<text x="41" y="229" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">15–30 s</text>
+<rect x="164" y="199" width="90.89999999999999" height="18" rx="2" fill="#496175"/>
+<text x="265" y="215" font-size="19" font-weight="700" text-anchor="start" fill="#496175">18</text>
+<rect x="164" y="225" width="343.4" height="18" rx="2" fill="#076c63"/>
+<text x="517" y="241" font-size="19" font-weight="700" text-anchor="start" fill="#076c63">68</text>
+<text x="944" y="229" font-size="19" font-weight="700" text-anchor="end" fill="#b84317">A reset   /   50 missed</text>
+<rect x="26" y="257" width="948" height="63" rx="8" fill="#eff5f8"/>
+<text x="41" y="295" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">30–45 s</text>
+<rect x="164" y="265" width="80.8" height="18" rx="2" fill="#496175"/>
+<text x="255" y="281" font-size="19" font-weight="700" text-anchor="start" fill="#496175">16</text>
+<rect x="164" y="291" width="535.3" height="18" rx="2" fill="#076c63"/>
+<text x="709" y="307" font-size="19" font-weight="700" text-anchor="start" fill="#076c63">106</text>
+<text x="944" y="295" font-size="19" font-weight="700" text-anchor="end" fill="#b84317">B reset   /   90 missed</text>
+<text x="41" y="361" font-size="20" font-weight="700" text-anchor="start" fill="#132d40">45–60 s</text>
+<rect x="164" y="331" width="151.5" height="18" rx="2" fill="#496175"/>
+<text x="326" y="347" font-size="19" font-weight="700" text-anchor="start" fill="#496175">30</text>
+<rect x="164" y="357" width="151.5" height="18" rx="2" fill="#076c63"/>
+<text x="326" y="373" font-size="19" font-weight="700" text-anchor="start" fill="#076c63">30</text>
+<rect x="25" y="398" width="950" height="52" rx="8" fill="#132d40"/>
+<text x="52" y="432" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">One-minute totals</text>
+<text x="469" y="432" font-size="21" font-weight="700" text-anchor="middle" fill="#ffffff">94 merged</text>
+<text x="758" y="432" font-size="21" font-weight="700" text-anchor="middle" fill="#9ef1db">234 counted by worker</text>
+</svg>
